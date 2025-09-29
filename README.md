@@ -1,4 +1,4 @@
-# ATM (Java)
+# ATM
 
 ## Overview
 This project implements a fully functional **ATM (Automated Teller Machine) System** in Java using:
@@ -84,3 +84,7 @@ The simulation demonstrates how an ATM transitions between states and interacts 
 1. Compile all `.java` files:
    ```bash
    javac *.java
+
+2. Run the Main class:
+   ```bash
+   java Main
